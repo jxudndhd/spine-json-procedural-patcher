@@ -1,0 +1,55 @@
+{
+  "appendBones": [
+    { "name": "sensor_core", "parent": "scanner_window", "x": 140, "y": 0, "scaleX": 0.9, "scaleY": 0.9 },
+    { "name": "sensor_core_osc", "parent": "sensor_core", "x": 0, "y": 0 }
+  ],
+  "clippedSlotGroups": [
+    {
+      "clippingSlot": "scanner_clip",
+      "beforeSlot": "scanner_beam",
+      "slots": [
+        { "name": "scanner_sensor_core", "bone": "sensor_core_osc", "color": "ffffff00", "attachment": "sensor_core_sprite" }
+      ]
+    }
+  ],
+  "attachments": [
+    {
+      "slot": "scanner_sensor_core",
+      "name": "sensor_core_sprite",
+      "data": { "x": 0, "y": 0, "width": 48, "height": 28 }
+    }
+  ],
+  "animations": {
+    "sensor_slide_deep": {
+      "slots": {
+        "scanner_sensor_core": { "color": [{ "time": 0, "color": "ffffffff" }, { "time": 10, "color": "ffffffff" }] }
+      },
+      "bones": {
+        "sensor_core": {
+          "translate": [
+            { "time": 0, "x": 0, "y": 0 },
+            { "time": 1.2, "x": -80, "y": 0 },
+            { "time": 10, "x": -80, "y": 0 }
+          ],
+          "scale": [
+            { "time": 0, "x": 1, "y": 1 },
+            { "time": 1.2, "x": 0.82, "y": 0.82 },
+            { "time": 10, "x": 0.82, "y": 0.82 }
+          ]
+        }
+      }
+    },
+    "sensor_oscillate": {
+      "bones": {
+        "sensor_core_osc": {
+          "translate": [
+            { "time": 0, "x": 0, "y": 0 },
+            { "time": 0.04, "x": 2, "y": 1.5 },
+            { "time": 0.08, "x": -2, "y": -1.5 },
+            { "time": 0.12, "x": 0, "y": 0 }
+          ]
+        }
+      }
+    }
+  }
+}

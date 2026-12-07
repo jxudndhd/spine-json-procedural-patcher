@@ -1,0 +1,61 @@
+{
+  "skeleton": {
+    "hash": "sample-scanner-v1",
+    "spine": "3.8.99",
+    "width": 320,
+    "height": 320
+  },
+  "bones": [
+    { "name": "root" },
+    { "name": "chassis", "parent": "root", "x": 0, "y": 100 },
+    { "name": "scanner_window", "parent": "chassis", "x": 120, "y": 40, "rotation": -15 }
+  ],
+  "slots": [
+    { "name": "chassis_body", "bone": "chassis", "attachment": "chassis_body" },
+    { "name": "scanner_bg", "bone": "scanner_window", "color": "ffffff00", "attachment": "scanner_bg" },
+    { "name": "scanner_clip", "bone": "scanner_window", "attachment": "scanner_clip" },
+    { "name": "scanner_beam", "bone": "scanner_window", "color": "ffffff00", "attachment": "scanner_beam" },
+    { "name": "scanner_frame", "bone": "scanner_window", "color": "ffffff00", "attachment": "scanner_frame" }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "chassis_body": {
+          "chassis_body": {
+            "type": "mesh",
+            "uvs": [0, 0, 1, 0, 1, 1, 0, 1],
+            "triangles": [0, 1, 2, 0, 2, 3],
+            "vertices": [1, 1, -50, 50, 1, 1, 50, 50, 1, 1, 50, -50, 1, 1, -50, -50, 1]
+          }
+        },
+        "scanner_bg": {
+          "scanner_bg": { "x": 80, "y": 0, "width": 200, "height": 180 }
+        },
+        "scanner_clip": {
+          "scanner_clip": {
+            "type": "clipping",
+            "end": "scanner_beam",
+            "vertexCount": 4,
+            "vertices": [0, -70, 180, -70, 180, 70, 0, 70]
+          }
+        },
+        "scanner_beam": {
+          "scanner_beam": { "x": 90, "y": 0, "width": 160, "height": 40 }
+        },
+        "scanner_frame": {
+          "scanner_frame": { "x": 80, "y": 0, "width": 200, "height": 180 }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "scanner_off": {
+      "slots": {
+        "scanner_bg": { "color": [{ "color": "ffffff00" }] },
+        "scanner_beam": { "color": [{ "color": "ffffff00" }] },
+        "scanner_frame": { "color": [{ "color": "ffffff00" }] }
+      }
+    }
+  }
+}
