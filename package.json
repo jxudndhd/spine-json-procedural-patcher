@@ -1,33 +1,33 @@
 {
-    "name":  "spine-json-procedural-patcher",
-    "version":  "1.0.0",
-    "description":  "Zero-dependency Node.js library and CLI for safely injecting bones, clipped slots, skin attachments, and procedural keyframe animations into Spine 3.8+ JSON skeletons without breaking mesh bone indices.",
-    "type":  "module",
-    "main":  "src/patcher.js",
-    "bin":  {
-                "spine-patch":  "src/cli.js"
-            },
-    "scripts":  {
-                    "test":  "node tests/verify.mjs",
-                    "demo":  "node src/cli.js patch examples/sample-skeleton.json examples/sample-patch.json"
-                },
-    "keywords":  [
-                     "spine",
-                     "spine-json",
-                     "procedural-animation",
-                     "2d-rigging",
-                     "game-dev-tools",
-                     "asset-pipeline",
-                     "cli"
-                 ],
-    "license":  "MIT",
-    "author":  "jxudndhd \u003cjxudndhd@users.noreply.github.com\u003e",
-    "homepage":  "https://github.com/jxudndhd/spine-json-procedural-patcher#readme",
-    "repository":  {
-                       "type":  "git",
-                       "url":  "git+https://github.com/jxudndhd/spine-json-procedural-patcher.git"
-                   },
-    "bugs":  {
-                 "url":  "https://github.com/jxudndhd/spine-json-procedural-patcher/issues"
-             }
+  "name": "spine-json-procedural-patcher",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js library and CLI for safely injecting bones, clipped slots, skin attachments, and procedural keyframe animations into Spine 3.8+ JSON skeletons without breaking mesh bone indices.",
+  "type": "module",
+  "main": "src/patcher.js",
+  "bin": {
+    "spine-patch": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node tests/verify.mjs",
+    "demo": "node src/cli.js patch examples/sample-skeleton.json examples/sample-patch.json"
+  },
+  "keywords": [
+    "spine",
+    "spine-json",
+    "procedural-animation",
+    "2d-rigging",
+    "game-dev-tools",
+    "asset-pipeline",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "jxudndhd <jxudndhd@users.noreply.github.com>",
+  "homepage": "https://github.com/jxudndhd/spine-json-procedural-patcher#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jxudndhd/spine-json-procedural-patcher.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jxudndhd/spine-json-procedural-patcher/issues"
+  }
 }

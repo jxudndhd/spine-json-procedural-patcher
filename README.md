@@ -52,6 +52,15 @@ if (!report.ok) {
 }
 ```
 
+## Design Trade-offs & Limitations
+
+- **Tail-only bone appending:** `appendBonesSafely()` intentionally forbids inserting bones before existing entries because weighted mesh vertices in Spine JSON store integer indices into `bones[]`. If you need to re-order bone hierarchy indexes, export from the Spine Editor instead.
+- **`drawOrder` timeline offsets:** Inserting new slots inside a clipping mask shifts the array indices of subsequent slots. Before patching a production rig, verify that existing `drawOrder` animations do not apply relative slot offsets crossing the insertion index (otherwise those offsets must be adjusted by `+insertedCount`).
+- **JSON-only format:** Operates on Spine 3.8+ `.json` exports (`skins` array or legacy object map). Binary `.skel` exports are not supported.
+- **Atlas coupling:** Skin attachments added via `addSkinAttachment()` must reference region names that already exist in the companion `.atlas` file; this tool does not repack PNG texture atlases.
+
+---
+
 ## Running Tests
 
 ```bash
